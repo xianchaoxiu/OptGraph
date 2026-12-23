@@ -4,89 +4,34 @@ The code in this toolbox implements "OptGraph: Large Language Models Enhanced Ev
 ![alt text](./framework.png)
 
 
-### What Is Included
+OptGraph uses large language models to turn natural-language optimization problems into mathematical formulations and executable solver code. It includes graph-based retrieval, solver execution, and validation-guided repair.
 
-- `WorkFlowGraphRAG.py`: main OptGraph workflow with graph-guided retrieval, validation, repair, and result export.
-- `GraphRAG/or_benchmark_graphrag_adaptive.json`: adaptive graph-structured modeling knowledge used in the main experiments.
-- `GraphRAG/adaptive_update_from_traces.py`: adaptive graph update utility for extracting reusable modeling knowledge from execution traces.
-- `GraphRAG/retrieve_or_benchmark_graphrag.py`: retrieval utility for expanding graph neighborhoods during inference.
-- `markdown_seeds/`: seed modeling-pattern descriptions.
-- `evaluate_result.py`: utility for computing exact and 5% tolerance accuracy from generated results.
-- `scripts/run_main_experiment.ps1`: example script for running the main experiment.
+## Quick start
 
-### What Is Not Included
-
-This public release does not include raw logs, temporary outputs, private error-analysis files, API keys, or non-main experimental scripts.
-
-### Installation
-
-```bash
-pip install -r requirements.txt
-```
-
-The generated solver code may require an optimization solver package such as PuLP or Gurobi, depending on the generated program and your local environment.
-
-### API Keys
-
-Set API keys through environment variables. Do not hard-code keys in the repository.
-
-```bash
-OPENAI_API_KEY=your_openai_api_key
-GEMINI_API_KEY=your_gemini_api_key
-```
-
-For OpenAI-compatible gateway services, configure the corresponding base URL variables in `.env.example`.
-
-### Datasets
-
-The processed CSV files for the six main benchmarks are placed under `Dataset/`:
-
-```text
-Dataset/
-  NL4OPT_old.csv
-  IndustryOR.csv
-  OptiBench_605.csv
-  MAMO_EasyLP_fixed.csv
-  MAMO_ComplexLP_fixed.csv
-  OptMATH_Bench.csv
-```
-
-Each CSV contains a `Query` column for the natural-language problem and a `Label` column for the ground-truth answer.
-
-### Run Main Experiment
-
-PowerShell example:
+Install the dependencies with Python 3.10 or later.
 
 ```powershell
-.\scripts\run_main_experiment.ps1
+python -m pip install -r requirements.txt
+Copy-Item .env.example .env
 ```
 
-Or run directly:
+Set your model API credentials in `.env`. Prepare an input CSV with a `Query` column and add a `Label` column if you want to score the outputs. Run the commands below from the project directory.
 
-```bash
-python WorkFlowGraphRAG.py
+```powershell
+python GraphRAGConstruction/build_or_benchmark_graphrag.py --output-dir local_assets
+$env:GRAPH_RAG_FILE_PATH = "local_assets/or_benchmark_graphrag.json"
+$env:RAG_FILE_PATH = "local_assets/OR_Benchmark_ModelingPattern_RAG.csv"
+$env:DATASET_PATH = "path/to/problems.csv"
+python WorkFlow.py --check-inputs
+python WorkFlow.py
 ```
 
-Main configurable variables include:
+The input check runs locally without API calls. You can supply an existing graph and knowledge cards through the same environment variables. Set `OPTGRAPH_ONLINE_UPDATE=1` to enable graph updates during a run.
 
-- `DATASET_FILENAME`: dataset file name under `Dataset/`.
-- `QUERY_COLUMN`: column containing the natural-language problem.
-- `MAX_SAMPLES`: maximum number of samples; use `0` for all samples.
-- `START_SOURCE_ROW` and `END_SOURCE_ROW`: optional row range.
-- `ENABLE_VALIDATION_AGENT`: set to `1` to enable validation and repair.
+Use `python evaluate_result.py --help` for scoring. The `experiments` directory includes the no-retrieval and vector-retrieval workflows.
 
-Outputs are written to `RESULT/`, which is ignored by git.
+Run the workflow in an isolated environment because it executes model-generated Python.
 
-### Adaptive Graph Update
-
-The released GraphRAG file is `GraphRAG/or_benchmark_graphrag_adaptive.json`.
-To update the graph from completed execution traces, use:
-
-```bash
-python GraphRAG/adaptive_update_from_traces.py
-```
-
-The update script reads API credentials from environment variables such as `OPENAI_API_KEY`.
 
 
 ### Citation
