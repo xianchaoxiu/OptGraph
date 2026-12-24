@@ -1,0 +1,1632 @@
+{
+  "programs": 92,
+  "included": 74,
+  "excluded": {
+    "D007": "solve time 0.17 s",
+    "D010": "solve time 0.13 s",
+    "D011": "ValueError: uses a solver callback",
+    "D012": "ValueError: uses a solver callback",
+    "D013": "ValueError: uses a solver callback",
+    "D014": "reference solve ended with no optimum Model too large for size-limited license; visit https://guro",
+    "D015": "ValueError: uses a solver callback",
+    "D016": "ValueError: uses a solver callback",
+    "D017": "ValueError: uses a solver callback",
+    "D018": "ValueError: uses a solver callback",
+    "D019": "ValueError: uses a solver callback",
+    "D039": "solve time 0.18 s",
+    "D055": "reference solve ended with timeout",
+    "D057": "reference solve ended with timeout",
+    "D058": "reference solve ended with timeout",
+    "D059": "reference solve ended with no optimum Model too large for size-limited license; visit https://guro",
+    "D064": "2 optimize calls",
+    "D088": "solve time 0.62 s"
+  },
+  "label_reproduced": 73,
+  "label_mismatch": {
+    "D037": [
+      851472.0,
+      851452.0
+    ]
+  },
+  "inert_on_reference": 11,
+  "faults_and_rewrites": 1627,
+  "not_evaluated": 2,
+  "groups": {
+    "confirmed/all": {
+      "count": 814,
+      "programs": 74,
+      "status": {
+        "flagged": 138,
+        "pct": 17.0,
+        "ci95": [
+          14.3,
+          19.7
+        ]
+      },
+      "obj5": {
+        "flagged": 597,
+        "pct": 73.3,
+        "ci95": [
+          68.6,
+          78.4
+        ]
+      },
+      "obj": {
+        "flagged": 702,
+        "pct": 86.2,
+        "ci95": [
+          82.1,
+          89.8
+        ]
+      },
+      "feas": {
+        "flagged": 575,
+        "pct": 70.6,
+        "ci95": [
+          67.0,
+          74.5
+        ]
+      },
+      "obj+feas": {
+        "flagged": 752,
+        "pct": 92.4,
+        "ci95": [
+          89.9,
+          94.6
+        ]
+      },
+      "multi1": {
+        "flagged": 746,
+        "pct": 91.6,
+        "ci95": [
+          87.9,
+          94.7
+        ]
+      },
+      "multi3": {
+        "flagged": 766,
+        "pct": 94.1,
+        "ci95": [
+          91.8,
+          96.2
+        ]
+      },
+      "multi5": {
+        "flagged": 773,
+        "pct": 95.0,
+        "ci95": [
+          92.7,
+          97.0
+        ]
+      },
+      "inert": {
+        "flagged": 524,
+        "pct": 64.4,
+        "ci95": [
+          58.2,
+          70.3
+        ]
+      }
+    },
+    "confirmed/drop_constraint": {
+      "count": 235,
+      "programs": 74,
+      "status": {
+        "flagged": 12,
+        "pct": 5.1,
+        "ci95": [
+          2.4,
+          8.3
+        ]
+      },
+      "obj5": {
+        "flagged": 152,
+        "pct": 64.7,
+        "ci95": [
+          57.5,
+          72.9
+        ]
+      },
+      "obj": {
+        "flagged": 185,
+        "pct": 78.7,
+        "ci95": [
+          71.7,
+          85.1
+        ]
+      },
+      "feas": {
+        "flagged": 211,
+        "pct": 89.8,
+        "ci95": [
+          85.4,
+          93.7
+        ]
+      },
+      "obj+feas": {
+        "flagged": 211,
+        "pct": 89.8,
+        "ci95": [
+          85.4,
+          93.7
+        ]
+      },
+      "multi1": {
+        "flagged": 200,
+        "pct": 85.1,
+        "ci95": [
+          78.5,
+          90.8
+        ]
+      },
+      "multi3": {
+        "flagged": 209,
+        "pct": 88.9,
+        "ci95": [
+          85.0,
+          92.9
+        ]
+      },
+      "multi5": {
+        "flagged": 212,
+        "pct": 90.2,
+        "ci95": [
+          86.3,
+          94.1
+        ]
+      },
+      "inert": {
+        "flagged": 177,
+        "pct": 75.3,
+        "ci95": [
+          66.9,
+          82.8
+        ]
+      }
+    },
+    "confirmed/drop_objective_term": {
+      "count": 76,
+      "programs": 29,
+      "status": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "obj5": {
+        "flagged": 64,
+        "pct": 84.2,
+        "ci95": [
+          75.7,
+          92.5
+        ]
+      },
+      "obj": {
+        "flagged": 72,
+        "pct": 94.7,
+        "ci95": [
+          89.9,
+          98.7
+        ]
+      },
+      "feas": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "obj+feas": {
+        "flagged": 72,
+        "pct": 94.7,
+        "ci95": [
+          89.9,
+          98.7
+        ]
+      },
+      "multi1": {
+        "flagged": 74,
+        "pct": 97.4,
+        "ci95": [
+          93.4,
+          100.0
+        ]
+      },
+      "multi3": {
+        "flagged": 76,
+        "pct": 100.0,
+        "ci95": [
+          100.0,
+          100.0
+        ]
+      },
+      "multi5": {
+        "flagged": 76,
+        "pct": 100.0,
+        "ci95": [
+          100.0,
+          100.0
+        ]
+      },
+      "inert": {
+        "flagged": 63,
+        "pct": 82.9,
+        "ci95": [
+          67.5,
+          95.4
+        ]
+      }
+    },
+    "confirmed/flip_inequality": {
+      "count": 180,
+      "programs": 71,
+      "status": {
+        "flagged": 66,
+        "pct": 36.7,
+        "ci95": [
+          29.5,
+          43.6
+        ]
+      },
+      "obj5": {
+        "flagged": 146,
+        "pct": 81.1,
+        "ci95": [
+          75.1,
+          87.0
+        ]
+      },
+      "obj": {
+        "flagged": 164,
+        "pct": 91.1,
+        "ci95": [
+          85.8,
+          95.9
+        ]
+      },
+      "feas": {
+        "flagged": 151,
+        "pct": 83.9,
+        "ci95": [
+          77.7,
+          89.5
+        ]
+      },
+      "obj+feas": {
+        "flagged": 174,
+        "pct": 96.7,
+        "ci95": [
+          94.0,
+          98.9
+        ]
+      },
+      "multi1": {
+        "flagged": 169,
+        "pct": 93.9,
+        "ci95": [
+          89.2,
+          97.8
+        ]
+      },
+      "multi3": {
+        "flagged": 172,
+        "pct": 95.6,
+        "ci95": [
+          91.4,
+          98.8
+        ]
+      },
+      "multi5": {
+        "flagged": 173,
+        "pct": 96.1,
+        "ci95": [
+          92.2,
+          99.0
+        ]
+      },
+      "inert": {
+        "flagged": 128,
+        "pct": 71.1,
+        "ci95": [
+          63.7,
+          78.7
+        ]
+      }
+    },
+    "confirmed/flip_objective": {
+      "count": 73,
+      "programs": 73,
+      "status": {
+        "flagged": 14,
+        "pct": 19.2,
+        "ci95": [
+          11.0,
+          28.8
+        ]
+      },
+      "obj5": {
+        "flagged": 68,
+        "pct": 93.2,
+        "ci95": [
+          87.7,
+          98.6
+        ]
+      },
+      "obj": {
+        "flagged": 71,
+        "pct": 97.3,
+        "ci95": [
+          93.2,
+          100.0
+        ]
+      },
+      "feas": {
+        "flagged": 14,
+        "pct": 19.2,
+        "ci95": [
+          11.0,
+          28.8
+        ]
+      },
+      "obj+feas": {
+        "flagged": 71,
+        "pct": 97.3,
+        "ci95": [
+          93.2,
+          100.0
+        ]
+      },
+      "multi1": {
+        "flagged": 73,
+        "pct": 100.0,
+        "ci95": [
+          100.0,
+          100.0
+        ]
+      },
+      "multi3": {
+        "flagged": 73,
+        "pct": 100.0,
+        "ci95": [
+          100.0,
+          100.0
+        ]
+      },
+      "multi5": {
+        "flagged": 73,
+        "pct": 100.0,
+        "ci95": [
+          100.0,
+          100.0
+        ]
+      },
+      "inert": {
+        "flagged": 36,
+        "pct": 49.3,
+        "ci95": [
+          38.4,
+          60.3
+        ]
+      }
+    },
+    "confirmed/relax_equality": {
+      "count": 51,
+      "programs": 38,
+      "status": {
+        "flagged": 1,
+        "pct": 2.0,
+        "ci95": [
+          0.0,
+          6.5
+        ]
+      },
+      "obj5": {
+        "flagged": 41,
+        "pct": 80.4,
+        "ci95": [
+          66.7,
+          93.5
+        ]
+      },
+      "obj": {
+        "flagged": 45,
+        "pct": 88.2,
+        "ci95": [
+          80.0,
+          95.9
+        ]
+      },
+      "feas": {
+        "flagged": 49,
+        "pct": 96.1,
+        "ci95": [
+          90.4,
+          100.0
+        ]
+      },
+      "obj+feas": {
+        "flagged": 49,
+        "pct": 96.1,
+        "ci95": [
+          90.4,
+          100.0
+        ]
+      },
+      "multi1": {
+        "flagged": 47,
+        "pct": 92.2,
+        "ci95": [
+          84.6,
+          98.2
+        ]
+      },
+      "multi3": {
+        "flagged": 47,
+        "pct": 92.2,
+        "ci95": [
+          84.6,
+          98.2
+        ]
+      },
+      "multi5": {
+        "flagged": 47,
+        "pct": 92.2,
+        "ci95": [
+          84.6,
+          98.2
+        ]
+      },
+      "inert": {
+        "flagged": 38,
+        "pct": 74.5,
+        "ci95": [
+          60.0,
+          88.2
+        ]
+      }
+    },
+    "confirmed/relax_integrality": {
+      "count": 39,
+      "programs": 39,
+      "status": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "obj5": {
+        "flagged": 18,
+        "pct": 46.2,
+        "ci95": [
+          30.8,
+          61.5
+        ]
+      },
+      "obj": {
+        "flagged": 28,
+        "pct": 71.8,
+        "ci95": [
+          56.4,
+          84.6
+        ]
+      },
+      "feas": {
+        "flagged": 31,
+        "pct": 79.5,
+        "ci95": [
+          66.7,
+          92.3
+        ]
+      },
+      "obj+feas": {
+        "flagged": 31,
+        "pct": 79.5,
+        "ci95": [
+          66.7,
+          92.3
+        ]
+      },
+      "multi1": {
+        "flagged": 36,
+        "pct": 92.3,
+        "ci95": [
+          84.6,
+          100.0
+        ]
+      },
+      "multi3": {
+        "flagged": 37,
+        "pct": 94.9,
+        "ci95": [
+          87.2,
+          100.0
+        ]
+      },
+      "multi5": {
+        "flagged": 38,
+        "pct": 97.4,
+        "ci95": [
+          92.3,
+          100.0
+        ]
+      },
+      "inert": {
+        "flagged": 10,
+        "pct": 25.6,
+        "ci95": [
+          12.8,
+          41.0
+        ]
+      }
+    },
+    "confirmed/wrong_rhs": {
+      "count": 160,
+      "programs": 72,
+      "status": {
+        "flagged": 45,
+        "pct": 28.1,
+        "ci95": [
+          20.0,
+          37.1
+        ]
+      },
+      "obj5": {
+        "flagged": 108,
+        "pct": 67.5,
+        "ci95": [
+          60.5,
+          75.4
+        ]
+      },
+      "obj": {
+        "flagged": 137,
+        "pct": 85.6,
+        "ci95": [
+          79.4,
+          91.6
+        ]
+      },
+      "feas": {
+        "flagged": 119,
+        "pct": 74.4,
+        "ci95": [
+          66.7,
+          81.9
+        ]
+      },
+      "obj+feas": {
+        "flagged": 144,
+        "pct": 90.0,
+        "ci95": [
+          84.6,
+          94.8
+        ]
+      },
+      "multi1": {
+        "flagged": 147,
+        "pct": 91.9,
+        "ci95": [
+          87.0,
+          96.4
+        ]
+      },
+      "multi3": {
+        "flagged": 152,
+        "pct": 95.0,
+        "ci95": [
+          91.4,
+          98.1
+        ]
+      },
+      "multi5": {
+        "flagged": 154,
+        "pct": 96.2,
+        "ci95": [
+          92.9,
+          99.3
+        ]
+      },
+      "inert": {
+        "flagged": 72,
+        "pct": 45.0,
+        "ci95": [
+          33.7,
+          55.8
+        ]
+      }
+    },
+    "fault/all": {
+      "count": 923,
+      "programs": 74,
+      "status": {
+        "flagged": 138,
+        "pct": 15.0,
+        "ci95": [
+          12.6,
+          17.4
+        ]
+      },
+      "obj5": {
+        "flagged": 597,
+        "pct": 64.7,
+        "ci95": [
+          59.8,
+          69.8
+        ]
+      },
+      "obj": {
+        "flagged": 702,
+        "pct": 76.1,
+        "ci95": [
+          71.3,
+          80.3
+        ]
+      },
+      "feas": {
+        "flagged": 575,
+        "pct": 62.3,
+        "ci95": [
+          58.4,
+          66.5
+        ]
+      },
+      "obj+feas": {
+        "flagged": 752,
+        "pct": 81.5,
+        "ci95": [
+          78.0,
+          84.9
+        ]
+      },
+      "multi1": {
+        "flagged": 746,
+        "pct": 80.8,
+        "ci95": [
+          75.7,
+          85.3
+        ]
+      },
+      "multi3": {
+        "flagged": 766,
+        "pct": 83.0,
+        "ci95": [
+          79.3,
+          86.4
+        ]
+      },
+      "multi5": {
+        "flagged": 773,
+        "pct": 83.7,
+        "ci95": [
+          80.1,
+          87.2
+        ]
+      },
+      "inert": {
+        "flagged": 564,
+        "pct": 61.1,
+        "ci95": [
+          54.3,
+          67.7
+        ]
+      }
+    },
+    "fault/drop_constraint": {
+      "count": 270,
+      "programs": 74,
+      "status": {
+        "flagged": 12,
+        "pct": 4.4,
+        "ci95": [
+          2.1,
+          7.3
+        ]
+      },
+      "obj5": {
+        "flagged": 152,
+        "pct": 56.3,
+        "ci95": [
+          49.1,
+          64.5
+        ]
+      },
+      "obj": {
+        "flagged": 185,
+        "pct": 68.5,
+        "ci95": [
+          60.7,
+          75.9
+        ]
+      },
+      "feas": {
+        "flagged": 211,
+        "pct": 78.1,
+        "ci95": [
+          72.9,
+          83.9
+        ]
+      },
+      "obj+feas": {
+        "flagged": 211,
+        "pct": 78.1,
+        "ci95": [
+          72.9,
+          83.9
+        ]
+      },
+      "multi1": {
+        "flagged": 200,
+        "pct": 74.1,
+        "ci95": [
+          66.6,
+          80.9
+        ]
+      },
+      "multi3": {
+        "flagged": 209,
+        "pct": 77.4,
+        "ci95": [
+          72.1,
+          83.2
+        ]
+      },
+      "multi5": {
+        "flagged": 212,
+        "pct": 78.5,
+        "ci95": [
+          72.8,
+          84.1
+        ]
+      },
+      "inert": {
+        "flagged": 198,
+        "pct": 73.3,
+        "ci95": [
+          65.2,
+          80.9
+        ]
+      }
+    },
+    "fault/drop_objective_term": {
+      "count": 77,
+      "programs": 29,
+      "status": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "obj5": {
+        "flagged": 64,
+        "pct": 83.1,
+        "ci95": [
+          74.3,
+          92.1
+        ]
+      },
+      "obj": {
+        "flagged": 72,
+        "pct": 93.5,
+        "ci95": [
+          87.4,
+          98.7
+        ]
+      },
+      "feas": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "obj+feas": {
+        "flagged": 72,
+        "pct": 93.5,
+        "ci95": [
+          87.4,
+          98.7
+        ]
+      },
+      "multi1": {
+        "flagged": 74,
+        "pct": 96.1,
+        "ci95": [
+          92.2,
+          100.0
+        ]
+      },
+      "multi3": {
+        "flagged": 76,
+        "pct": 98.7,
+        "ci95": [
+          96.3,
+          100.0
+        ]
+      },
+      "multi5": {
+        "flagged": 76,
+        "pct": 98.7,
+        "ci95": [
+          96.3,
+          100.0
+        ]
+      },
+      "inert": {
+        "flagged": 64,
+        "pct": 83.1,
+        "ci95": [
+          67.6,
+          95.6
+        ]
+      }
+    },
+    "fault/flip_inequality": {
+      "count": 181,
+      "programs": 71,
+      "status": {
+        "flagged": 66,
+        "pct": 36.5,
+        "ci95": [
+          29.3,
+          43.4
+        ]
+      },
+      "obj5": {
+        "flagged": 146,
+        "pct": 80.7,
+        "ci95": [
+          74.6,
+          86.5
+        ]
+      },
+      "obj": {
+        "flagged": 164,
+        "pct": 90.6,
+        "ci95": [
+          85.5,
+          95.5
+        ]
+      },
+      "feas": {
+        "flagged": 151,
+        "pct": 83.4,
+        "ci95": [
+          77.0,
+          89.3
+        ]
+      },
+      "obj+feas": {
+        "flagged": 174,
+        "pct": 96.1,
+        "ci95": [
+          93.4,
+          98.5
+        ]
+      },
+      "multi1": {
+        "flagged": 169,
+        "pct": 93.4,
+        "ci95": [
+          88.7,
+          97.6
+        ]
+      },
+      "multi3": {
+        "flagged": 172,
+        "pct": 95.0,
+        "ci95": [
+          90.8,
+          98.3
+        ]
+      },
+      "multi5": {
+        "flagged": 173,
+        "pct": 95.6,
+        "ci95": [
+          91.4,
+          98.9
+        ]
+      },
+      "inert": {
+        "flagged": 128,
+        "pct": 70.7,
+        "ci95": [
+          63.3,
+          78.0
+        ]
+      }
+    },
+    "fault/flip_objective": {
+      "count": 73,
+      "programs": 73,
+      "status": {
+        "flagged": 14,
+        "pct": 19.2,
+        "ci95": [
+          11.0,
+          28.8
+        ]
+      },
+      "obj5": {
+        "flagged": 68,
+        "pct": 93.2,
+        "ci95": [
+          87.7,
+          98.6
+        ]
+      },
+      "obj": {
+        "flagged": 71,
+        "pct": 97.3,
+        "ci95": [
+          93.2,
+          100.0
+        ]
+      },
+      "feas": {
+        "flagged": 14,
+        "pct": 19.2,
+        "ci95": [
+          11.0,
+          28.8
+        ]
+      },
+      "obj+feas": {
+        "flagged": 71,
+        "pct": 97.3,
+        "ci95": [
+          93.2,
+          100.0
+        ]
+      },
+      "multi1": {
+        "flagged": 73,
+        "pct": 100.0,
+        "ci95": [
+          100.0,
+          100.0
+        ]
+      },
+      "multi3": {
+        "flagged": 73,
+        "pct": 100.0,
+        "ci95": [
+          100.0,
+          100.0
+        ]
+      },
+      "multi5": {
+        "flagged": 73,
+        "pct": 100.0,
+        "ci95": [
+          100.0,
+          100.0
+        ]
+      },
+      "inert": {
+        "flagged": 36,
+        "pct": 49.3,
+        "ci95": [
+          38.4,
+          60.3
+        ]
+      }
+    },
+    "fault/relax_equality": {
+      "count": 86,
+      "programs": 49,
+      "status": {
+        "flagged": 1,
+        "pct": 1.2,
+        "ci95": [
+          0.0,
+          4.1
+        ]
+      },
+      "obj5": {
+        "flagged": 41,
+        "pct": 47.7,
+        "ci95": [
+          35.2,
+          64.5
+        ]
+      },
+      "obj": {
+        "flagged": 45,
+        "pct": 52.3,
+        "ci95": [
+          40.2,
+          67.1
+        ]
+      },
+      "feas": {
+        "flagged": 49,
+        "pct": 57.0,
+        "ci95": [
+          44.8,
+          70.9
+        ]
+      },
+      "obj+feas": {
+        "flagged": 49,
+        "pct": 57.0,
+        "ci95": [
+          44.8,
+          70.9
+        ]
+      },
+      "multi1": {
+        "flagged": 47,
+        "pct": 54.7,
+        "ci95": [
+          41.6,
+          69.4
+        ]
+      },
+      "multi3": {
+        "flagged": 47,
+        "pct": 54.7,
+        "ci95": [
+          41.6,
+          69.4
+        ]
+      },
+      "multi5": {
+        "flagged": 47,
+        "pct": 54.7,
+        "ci95": [
+          41.6,
+          69.4
+        ]
+      },
+      "inert": {
+        "flagged": 49,
+        "pct": 57.0,
+        "ci95": [
+          42.1,
+          72.9
+        ]
+      }
+    },
+    "fault/relax_integrality": {
+      "count": 52,
+      "programs": 52,
+      "status": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "obj5": {
+        "flagged": 18,
+        "pct": 34.6,
+        "ci95": [
+          21.2,
+          48.1
+        ]
+      },
+      "obj": {
+        "flagged": 28,
+        "pct": 53.8,
+        "ci95": [
+          40.4,
+          67.3
+        ]
+      },
+      "feas": {
+        "flagged": 31,
+        "pct": 59.6,
+        "ci95": [
+          46.2,
+          73.1
+        ]
+      },
+      "obj+feas": {
+        "flagged": 31,
+        "pct": 59.6,
+        "ci95": [
+          46.2,
+          73.1
+        ]
+      },
+      "multi1": {
+        "flagged": 36,
+        "pct": 69.2,
+        "ci95": [
+          55.8,
+          80.8
+        ]
+      },
+      "multi3": {
+        "flagged": 37,
+        "pct": 71.2,
+        "ci95": [
+          57.7,
+          82.7
+        ]
+      },
+      "multi5": {
+        "flagged": 38,
+        "pct": 73.1,
+        "ci95": [
+          59.6,
+          84.6
+        ]
+      },
+      "inert": {
+        "flagged": 10,
+        "pct": 19.2,
+        "ci95": [
+          9.6,
+          30.8
+        ]
+      }
+    },
+    "fault/wrong_rhs": {
+      "count": 184,
+      "programs": 73,
+      "status": {
+        "flagged": 45,
+        "pct": 24.5,
+        "ci95": [
+          17.3,
+          32.7
+        ]
+      },
+      "obj5": {
+        "flagged": 108,
+        "pct": 58.7,
+        "ci95": [
+          51.6,
+          66.9
+        ]
+      },
+      "obj": {
+        "flagged": 137,
+        "pct": 74.5,
+        "ci95": [
+          67.0,
+          82.7
+        ]
+      },
+      "feas": {
+        "flagged": 119,
+        "pct": 64.7,
+        "ci95": [
+          56.6,
+          72.9
+        ]
+      },
+      "obj+feas": {
+        "flagged": 144,
+        "pct": 78.3,
+        "ci95": [
+          71.1,
+          85.3
+        ]
+      },
+      "multi1": {
+        "flagged": 147,
+        "pct": 79.9,
+        "ci95": [
+          73.1,
+          86.8
+        ]
+      },
+      "multi3": {
+        "flagged": 152,
+        "pct": 82.6,
+        "ci95": [
+          76.7,
+          89.0
+        ]
+      },
+      "multi5": {
+        "flagged": 154,
+        "pct": 83.7,
+        "ci95": [
+          78.1,
+          89.7
+        ]
+      },
+      "inert": {
+        "flagged": 79,
+        "pct": 42.9,
+        "ci95": [
+          31.2,
+          54.5
+        ]
+      }
+    },
+    "rewrite/all": {
+      "count": 702,
+      "programs": 74,
+      "status": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "obj5": {
+        "flagged": 74,
+        "pct": 10.5,
+        "ci95": [
+          9.3,
+          12.0
+        ]
+      },
+      "obj": {
+        "flagged": 74,
+        "pct": 10.5,
+        "ci95": [
+          9.3,
+          12.0
+        ]
+      },
+      "feas": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "obj+feas": {
+        "flagged": 74,
+        "pct": 10.5,
+        "ci95": [
+          9.3,
+          12.0
+        ]
+      },
+      "multi1": {
+        "flagged": 74,
+        "pct": 10.5,
+        "ci95": [
+          9.3,
+          12.0
+        ]
+      },
+      "multi3": {
+        "flagged": 74,
+        "pct": 10.5,
+        "ci95": [
+          9.3,
+          12.0
+        ]
+      },
+      "multi5": {
+        "flagged": 74,
+        "pct": 10.5,
+        "ci95": [
+          9.3,
+          12.0
+        ]
+      },
+      "inert": {
+        "flagged": 152,
+        "pct": 21.7,
+        "ci95": [
+          10.3,
+          34.0
+        ]
+      }
+    },
+    "rewrite/implied_constraint": {
+      "count": 181,
+      "programs": 70,
+      "status": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "obj5": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "obj": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "feas": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "obj+feas": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "multi1": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "multi3": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "multi5": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "inert": {
+        "flagged": 39,
+        "pct": 21.5,
+        "ci95": [
+          9.6,
+          34.0
+        ]
+      }
+    },
+    "rewrite/negate_objective": {
+      "count": 74,
+      "programs": 74,
+      "status": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "obj5": {
+        "flagged": 74,
+        "pct": 100.0,
+        "ci95": [
+          100.0,
+          100.0
+        ]
+      },
+      "obj": {
+        "flagged": 74,
+        "pct": 100.0,
+        "ci95": [
+          100.0,
+          100.0
+        ]
+      },
+      "feas": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "obj+feas": {
+        "flagged": 74,
+        "pct": 100.0,
+        "ci95": [
+          100.0,
+          100.0
+        ]
+      },
+      "multi1": {
+        "flagged": 74,
+        "pct": 100.0,
+        "ci95": [
+          100.0,
+          100.0
+        ]
+      },
+      "multi3": {
+        "flagged": 74,
+        "pct": 100.0,
+        "ci95": [
+          100.0,
+          100.0
+        ]
+      },
+      "multi5": {
+        "flagged": 74,
+        "pct": 100.0,
+        "ci95": [
+          100.0,
+          100.0
+        ]
+      },
+      "inert": {
+        "flagged": 11,
+        "pct": 14.9,
+        "ci95": [
+          6.8,
+          23.0
+        ]
+      }
+    },
+    "rewrite/scale_constraint": {
+      "count": 266,
+      "programs": 73,
+      "status": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "obj5": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "obj": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "feas": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "obj+feas": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "multi1": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "multi3": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "multi5": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "inert": {
+        "flagged": 63,
+        "pct": 23.7,
+        "ci95": [
+          10.5,
+          36.4
+        ]
+      }
+    },
+    "rewrite/slack_variable": {
+      "count": 181,
+      "programs": 70,
+      "status": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "obj5": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "obj": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "feas": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "obj+feas": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "multi1": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "multi3": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "multi5": {
+        "flagged": 0,
+        "pct": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "inert": {
+        "flagged": 39,
+        "pct": 21.5,
+        "ci95": [
+          9.6,
+          34.0
+        ]
+      }
+    }
+  }
+}
