@@ -6,7 +6,7 @@ The code in this toolbox implements "OptGraph: Large Language Models Enhanced Ev
 
 OptGraph uses large language models to turn natural-language optimization problems into mathematical formulations and executable solver code. It includes graph-based retrieval, solver execution, and validation-guided repair.
 
-## Quick start
+### Quick start
 
 Install the dependencies with Python 3.10 or later.
 
@@ -30,8 +30,26 @@ The input check runs locally without API calls. You can supply an existing graph
 
 Use `python evaluate_result.py --help` for scoring. The `experiments` directory includes the no-retrieval and vector-retrieval workflows.
 
-Run the workflow in an isolated environment because it executes model-generated Python.
+### Experiments
 
+`experiments/run.py` starts one configured run. `--arm none|flat|structured|graph` changes only the retrieval step, so these four runs share the same prompts and repair budget.
+
+```powershell
+python experiments/prepare_datasets.py
+python experiments/run.py --dataset logior --arm graph --graph local_assets/or_benchmark_graphrag.json --cards local_assets/OR_Benchmark_ModelingPattern_RAG.csv --repeat 1
+python experiments/run.py --help
+```
+
+| Script | Purpose |
+|---|---|
+| `experiments/compare_runs.py` | Accuracy over repeated runs, confidence intervals, and a paired McNemar test |
+| `experiments/repair_transitions.py` | Problems fixed and problems broken by repair |
+| `experiments/leakage_check.py` | Text overlap between retrieval knowledge and test problems |
+| `experiments/verification_study.py` | Error detection by verification method, without LLM calls |
+
+Optional checks and their switches are described in `.env.example`. Run the tests with `python -m unittest tests.test_modules tests.test_workflow tests.test_local_config`.
+
+Generated programs that use files, the shell, or the network are rejected before they run. This check is not a sandbox. Run the workflow in an isolated environment because it executes model-generated Python.
 
 
 ### Citation
